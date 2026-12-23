@@ -1,0 +1,31 @@
+.base-button {
+  padding: 8px 12px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  color: white;
+  font-weight: 500;
+}
+.base-button.primary {
+  background: #245c98;
+}
+.base-button.secondary {
+  background: #e7eef7;
+  color: #203d60;
+  border-color: #d3deec;
+}
+.base-button.danger {
+  background: #b52e39;
+}
+.base-button.success {
+  background: #24744d;
+}
+.base-button.warning {
+  background: #ad650e;
+}
+.base-button:hover:not(:disabled) {
+  filter: brightness(0.93);
+}
+.base-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

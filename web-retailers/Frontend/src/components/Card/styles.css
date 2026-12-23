@@ -1,0 +1,8 @@
+.card {
+  border-radius: 12px;
+  border: 1px solid #dfe6ef;
+  box-shadow: 0 3px 12px #20334c0c;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+}

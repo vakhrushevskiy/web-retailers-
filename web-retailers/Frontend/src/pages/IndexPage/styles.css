@@ -1,0 +1,74 @@
+.main-container .main-table {
+  flex: 7;
+  min-width: 0;
+}
+.main-container .edit-section {
+  flex: 3;
+  min-width: 260px;
+}
+.main-table .card {
+  overflow-x: auto;
+}
+.item-table th.sortable {
+  cursor: pointer;
+}
+.table-footer {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 6px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+.table-filters {
+  padding-top: 16px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.table-inputs,
+.filter-buttons {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.table-inputs input {
+  width: 145px;
+}
+.cycle-panel {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid #dfe6ef;
+}
+.hint {
+  color: #59697c;
+  font-size: 12px;
+}
+.cycle-result {
+  border-left: 3px solid #24744d;
+  padding: 10px;
+  overflow-wrap: anywhere;
+  font-size: 14px;
+}
+.cycle-ok {
+  background: #edf7f0;
+}
+.cycle-error {
+  background: #fff0ef;
+  border-color: #b52e39;
+}
+.cycle-result p {
+  margin: 8px 0 0;
+}
+@media (max-width: 1050px) {
+  .main-container {
+    flex-wrap: wrap;
+  }
+  .main-container .main-table,
+  .main-container .edit-section {
+    flex: 1 1 100%;
+    width: 100%;
+  }
+}

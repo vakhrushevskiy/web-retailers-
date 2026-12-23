@@ -1,0 +1,32 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    sans-serif;
+  background: #f3f6fa;
+  color: #1d2b40;
+}
+* {
+  box-sizing: border-box;
+}
+input,
+select {
+  font: inherit;
+  color: inherit;
+  background: white;
+  border: 1px solid #c8d3e2;
+  border-radius: 6px;
+  padding: 8px;
+}
+button {
+  font: inherit;
+  cursor: pointer;
+}
+input:focus,
+select:focus {
+  outline: 2px solid #749bd1;
+  outline-offset: 1px;
+}
